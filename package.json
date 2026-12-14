@@ -1,0 +1,17 @@
+{
+  "name": "api-tareas-ciberseguridad",
+  "version": "1.0.0",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "start": "node index.js"
+  },
+  "keywords": [],
+  "author": "Deyanira Aguayo",
+  "license": "ISC",
+  "description": "API REST de tareas de ciberseguridad",
+  "private": true,
+  "dependencies": {
+    "express": "^5.3.0"
+  }
+}

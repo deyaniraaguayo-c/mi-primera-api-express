@@ -1,0 +1,5 @@
+node_modules/
+.env
+*.log
+evidencias/0[1-8]-*.png
+evidencias/0[1-8]-*.txt
